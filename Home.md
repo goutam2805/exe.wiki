@@ -4,7 +4,7 @@
   
   The Project is completed keeping in mind the key principles of DevOps Engineering.
 
-  The objective could have been achieved in multiple ways, but AWS ECS (Container Instances) method is opted to complete the project is   
+  The objective could have been achieved in multiple ways, but AWS ECS (Container Instances) method is opted to complete the project.  
   The complete infrastructure is built with Terraform (Infrastructure as Code). 
   
   AWS ECS offers two methodologies for running Docker containers on the cluster:
