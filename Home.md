@@ -805,7 +805,7 @@ CONTAINER ID        IMAGE                                                   COMM
 a57aba5bb56f        063962783825.dkr.ecr.ap-south-1.amazonaws.com/myapp:1   "npm start"            Up About a minute   Up About a minute     0.0.0.0:3000->3000/tcp   ecs-myapp-4-myapp-b2dee78d9vcafb6b25d00                 ecs-agent
 d75b772908e1        amazon/amazon-ecs-agent:latest                          "/agent"               5 minutes ago       Up 5 minutes                                   ecs-agent
 ```
-Now if we do a curl on the localhost with posrt number 3000, we should get Hello World!
+Now if we do a curl on the localhost with port number 3000, we should get Hello World!
 
 ```
 [root@ip-10-0-1-97 ecs]# curl localhost:3000
