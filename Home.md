@@ -642,7 +642,7 @@ Terraform will perform the following actions:
   + resource "aws_subnet" "main-private-1" {
       + arn                             = (known after apply)
       + assign_ipv6_address_on_creation = false
-      + availability_zone               = "eu-west-1a"
+      + availability_zone               = "ap-south-1a"
       + availability_zone_id            = (known after apply)
       + cidr_block                      = "10.0.4.0/24"
       + id                              = (known after apply)
@@ -659,7 +659,7 @@ Terraform will perform the following actions:
   + resource "aws_subnet" "main-private-2" {
       + arn                             = (known after apply)
       + assign_ipv6_address_on_creation = false
-      + availability_zone               = "eu-west-1b"
+      + availability_zone               = "ap-south-1b"
       + availability_zone_id            = (known after apply)
       + cidr_block                      = "10.0.5.0/24"
       + id                              = (known after apply)
@@ -676,7 +676,7 @@ Terraform will perform the following actions:
   + resource "aws_subnet" "main-private-3" {
       + arn                             = (known after apply)
       + assign_ipv6_address_on_creation = false
-      + availability_zone               = "eu-west-1c"
+      + availability_zone               = "ap-south-1c"
       + availability_zone_id            = (known after apply)
       + cidr_block                      = "10.0.6.0/24"
       + id                              = (known after apply)
@@ -693,7 +693,7 @@ Terraform will perform the following actions:
   + resource "aws_subnet" "main-public-1" {
       + arn                             = (known after apply)
       + assign_ipv6_address_on_creation = false
-      + availability_zone               = "eu-west-1a"
+      + availability_zone               = "ap-south-1a"
       + availability_zone_id            = (known after apply)
       + cidr_block                      = "10.0.1.0/24"
       + id                              = (known after apply)
@@ -710,7 +710,7 @@ Terraform will perform the following actions:
   + resource "aws_subnet" "main-public-2" {
       + arn                             = (known after apply)
       + assign_ipv6_address_on_creation = false
-      + availability_zone               = "eu-west-1b"
+      + availability_zone               = "ap-south-1b"
       + availability_zone_id            = (known after apply)
       + cidr_block                      = "10.0.2.0/24"
       + id                              = (known after apply)
@@ -727,7 +727,7 @@ Terraform will perform the following actions:
   + resource "aws_subnet" "main-public-3" {
       + arn                             = (known after apply)
       + assign_ipv6_address_on_creation = false
-      + availability_zone               = "eu-west-1c"
+      + availability_zone               = "ap-south-1c"
       + availability_zone_id            = (known after apply)
       + cidr_block                      = "10.0.3.0/24"
       + id                              = (known after apply)
